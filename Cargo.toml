@@ -32,7 +32,7 @@ internet2 = { version = "0.3.10", features = ["serde", "url", "zmq"] }
 microservices = { version = "0.3.10", default-features = false, features = ["serde", "node"] }
 # Bitcoin
 bitcoin = { version = "0.26", features = ["use-serde"] }
-miniscript = { version = "5", features = ["use-serde"] }
+miniscript = { version = "7", features = ["use-serde"] }
 electrum-client = { version = "0.6", optional = true }
 # Rust language
 lazy_static = "1.4"
